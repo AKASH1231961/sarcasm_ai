@@ -6,7 +6,7 @@ import re
 df = pd.read_csv("friends_script.csv")
 
 df = df.dropna(subset=['Name', 'Lines'])
-df = df.reset_index(drop=True)          # 🔑 KEY FIX: make index contiguous
+df = df.reset_index(drop=True)          #  KEY FIX make index contiguous
 
 df['Character'] = df['Name'].astype(str).str.strip()
 df['Lines'] = df['Lines'].astype(str).str.strip()
